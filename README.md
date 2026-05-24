@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Chen 👋
 
-<!--
-**ChenHe-InfoViz/ChenHe-InfoViz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of information visualization, human-computer interaction, and human-centered AI.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 Multi-agent interactive systems
+- 📊 Human-AI collaboration & visualization
+- 🧠 Visual data analysis with insight externalization and sharing
+- 🎨 Product thinking for AI-powered tools
+
+## Interests
+
+- Product Design
+- AI/LLM Interfaces
+- Data Visualization
+- Human-Computer Interaction
+
+## Publications
+
+📚 Full publication list:  
+[Google Scholar](https://scholar.google.fi/citations?user=h-gXt84AAAAJ&hl=en)
+
+---
+
+> Building human-centered AI that augments human capabilities while remaining under human control.
